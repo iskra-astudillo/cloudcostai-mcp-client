@@ -14,14 +14,14 @@ This repository holds small, working examples for the hosted **CloudCostAI** MCP
 
 | Tool | What it does |
 |---|---|
-| `cloudcost_audit_csv` | Send the CSV text. Returns the total, spend by category and each waste finding with a monthly dollar estimate and fix steps. Pricing: {"unit": "call", "price_us |
-| `cloudcost_about` | What Cloud Cost AI does and what is free Pricing: {"unit": "call", "price_usd": 0, "free_quota": "200 per day per IP", "note": "Keyed volume pricing is publishe |
-| `cloudcost_pricing` | Where prices live and what costs nothing Pricing: {"unit": "call", "price_usd": 0, "free_quota": "200 per day per IP", "note": "Keyed volume pricing is publishe |
-| `cloudcost_start_audit` | Returns where to upload a billing export, how to open a Stripe Checkout Session for the $179 one-time audit, and the free option. Creates no charge and no sessi |
+| `cloudcost_audit_csv` | Send the CSV text. Returns the total, spend by category and each waste finding with a monthly dollar estimate and fix steps. |
+| `cloudcost_about` | What Cloud Cost AI does and what is free. |
+| `cloudcost_pricing` | Where prices live and what costs nothing. |
+| `cloudcost_start_audit` | Returns where to upload a billing export, how to open a Stripe Checkout Session for the $179 one-time audit, and the free option. |
 | `usage_get` | Usage for the calling key (last 30 days) |
 | `get_company_info` | What this company sells, who it is for, and every agent/API entry point. No account needed. |
 | `list_pricing` | Current plans and prices in USD: plan, interval, amount_usd, currency, what_you_get. No account needed. |
-| `get_checkout_link` | Checkout URL for a plan. With no arguments: the main paid plan. Where the site supports it the URL is a Stripe-hosted Checkout session (created unpaid; a human  |
+| `get_checkout_link` | Checkout URL for a plan. With no arguments: the main paid plan. |
 | `search_site` | Find pages on this site by keyword; returns url, title and summary. |
 
 ## Try it
